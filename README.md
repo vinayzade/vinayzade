@@ -1,16 +1,58 @@
-## Hi there 👋
+# Hi 👋 I'm Vinay Zade
 
-<!--
-**vinayzade/vinayzade** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Senior Mobile Application Developer with 10+ years of experience building Android, iOS, and React Native applications.
 
-Here are some ideas to get you started:
+## 🚀 About Me
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+* 📱 Senior React Native Developer
+* 🤖 Exploring AI Agents & Agentic AI
+* ☁️ Learning MLOps & Cloud Technologies
+* 💻 Android (Java/Kotlin)
+* ⚡ TypeScript, JavaScript
+* 🔥 Firebase, CI/CD, Fastlane
+* 📍 Mumbai, India
+
+## 🛠 Tech Stack
+
+### Mobile
+
+* React Native
+* Android SDK
+* Kotlin
+* Java
+
+### Frontend
+
+* React
+* TypeScript
+* JavaScript
+
+### State Management
+
+* Redux Toolkit
+* Zustand
+* MMKV
+
+### Backend & Cloud
+
+* Node.js
+* Firebase
+* REST APIs
+
+### DevOps
+
+* GitHub Actions
+* Fastlane
+* CI/CD
+
+## 🌱 Currently Learning
+
+* AI Agents
+* Agentic AI
+* MLOps
+* Kotlin Multiplatform (KMP)
+
+## 📫 Connect With Me
+
+* LinkedIn: https://www.linkedin.com/in/vinay-zade-8b453810a/
+* Email: zadevinay15@gmail.com
